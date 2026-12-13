@@ -1,0 +1,24 @@
+# Build outputs
+*.o
+*.exe
+__pycache__/
+*.py[cod]
+/stdin_gateway
+/gateway_tests
+/pty_gateway
+/v1_stream_tests
+/pty_v1_gateway
+/pty_v1_storage_gateway
+/forward_once
+/forward_retry
+/forward_retry_3
+# Runtime data and local environment
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+.vscode/
+.idea/

@@ -1,0 +1,90 @@
+[
+  {
+    "file": "ack_receiver.py",
+    "sha256": "198e68f2c7b171ea5a114b988508f239ef901fba9247df0d4f1ffa5035234dea"
+  },
+  {
+    "file": "ack_receiver_fault.py",
+    "sha256": "a69e8d53a335f3ed222110f0407dd693e4e431c5c089156812d111dd36ea3b54"
+  },
+  {
+    "file": "forward_once.c",
+    "sha256": "200cbb21c30dfd02b57a3be949921745c385c04008953aa66f8c1e267d3c54bf"
+  },
+  {
+    "file": "forward_retry.c",
+    "sha256": "7553cc11b39b295c282a929e9c9f211387eb857cf0b35614433e0da7b3a258c3"
+  },
+  {
+    "file": "gateway_parser.c",
+    "sha256": "15912022dcc13f23946edaf4ad186897a470ec065b94ef07f37927b2a33c19c4"
+  },
+  {
+    "file": "gateway_parser.h",
+    "sha256": "2c0d67d6b6067b7b3ecb94a647ee33e39ab19bafca56f950f578efd8a400daea"
+  },
+  {
+    "file": "gateway_tests.c",
+    "sha256": "7a9e932848d760b2869031cd14dbf7f24e5835157a08c611253b2ef3aebc494f"
+  },
+  {
+    "file": "measurement_store.c",
+    "sha256": "ec8a549f0430f662a9e9c63c83ba58af5443f1dda86b0fb0e336fd901140bde6"
+  },
+  {
+    "file": "measurement_store.h",
+    "sha256": "1ed5131fc1f374b9175c7db6fc667c00bcb21bb7bda40444f497bd214427c6d6"
+  },
+  {
+    "file": "pending_limit.sql",
+    "sha256": "2f3d6fb77967b15ca236772d90e2054e7ac91eaedcd76730440d96bf80fbb9b6"
+  },
+  {
+    "file": "pty_gateway.c",
+    "sha256": "1533fcccdf16e680851bb102d94b0286bdc6578808d5042c46d494d66f8e02b4"
+  },
+  {
+    "file": "pty_v1_gateway.c",
+    "sha256": "07336c8fd8031f2fb5cb0eca9c91ab84b1ada4ae4a21a3fcce7ea22de8bdb607"
+  },
+  {
+    "file": "pty_v1_sender.py",
+    "sha256": "96b2836e4d65e8b23f5044bec9312ab4ee2a7471d1caa99862631a7fbb3bdb2d"
+  },
+  {
+    "file": "pty_v1_storage_gateway.c",
+    "sha256": "887b8d0906d43fbe27e448a0c979ad98b52ffea61da40f38546eba2e43c9ea06"
+  },
+  {
+    "file": "run_checks.sh",
+    "sha256": "c807034575cd7767d474cbf74be6812741c6192a20483214d4ae7a80b9cc7cab"
+  },
+  {
+    "file": "schema.sql",
+    "sha256": "0bab56267b745db827a40f214709cc7ef2ab8255b03c514cd3c51601ec020b45"
+  },
+  {
+    "file": "stdin_gateway.c",
+    "sha256": "f0337fbed91f70769ebd4125058a58e2ec2bb022012c3792a950e4db12e2212e"
+  },
+  {
+    "file": "test_pending_limit.py",
+    "sha256": "7e1eb2de1557f2165aeb556084a042bbbd2e259c43eba66b4efb1bd9e5759d7e"
+  },
+  {
+    "file": "test_receiver_auto.py",
+    "sha256": "75914e23cbae063da6f747cf0f141b08ea7a53d702da2b11b4208a05be66405d"
+  },
+  {
+    "file": "v1_protocol.c",
+    "sha256": "d36e843af29155a212f803108f37478e50b671ed3eba112a83a2f82f95254399"
+  },
+  {
+    "file": "v1_protocol.h",
+    "sha256": "0449f7715743cce4cd4fcb37d9f6a21b7602ef0960d39d51a7df3732e510422b"
+  },
+  {
+    "file": "v1_stream_tests.c",
+    "sha256": "6c5ecd175600d11c21b6b9fdbbe8d990759c8a51ab1f591412e7c9272c11e5bd"
+  }
+]
