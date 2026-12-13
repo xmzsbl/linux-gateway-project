@@ -107,7 +107,7 @@ sqlite3 -readonly -header -column receiver_lab.db "SELECT * FROM received;"
 - **半帧超时**：在模拟器副本中将 `time.sleep(1)` 改成 `time.sleep(5)`，先到的 AA 超时，其余迟到不能补原帧；最后完整负温度帧仍能入库。
 - **端口占用**：快速重启曾遇到 `Address already in use`。先用 `ss -ltnp 'sport = :9000'` 检查，不盲目终止未知进程。该问题未作为本次整理中的功能修复。
 
-## 仓库布局与复习入口
+## 仓库布局
 
 - 根目录 `.c/.h`：可构建的共享模块、设备入口、解析测试及转发器。
 - 根目录 `.py/.sql/.sh`：模拟器、接收端、自动测试、初始化和构建检查。
